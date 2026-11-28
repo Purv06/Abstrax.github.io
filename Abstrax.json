@@ -1,22 +1,6 @@
 [
   {
     "author": "Raj Arya",
-    "name": "Azure Wave",
-    "collections": "Dazzll",
-    "url": "https://raw.githubusercontent.com/Purv06/Abstrax.github.io/main/Dazzll/Flux_Schnell_minimal_layered_abstract_design_featuring_ultraso_1_upscayl_2x_upscayl-lite-4x.png",
-    "thumbnail": "https://raw.githubusercontent.com/Purv06/Abstrax.github.io/main/Thumbnail/thumb_Flux_Schnell_minimal_layered_abstract_design_featuring_ultraso_1_upscayl_2x_upscayl-lite-4x.jpg",
-    "featured": true
-  },
-  {
-    "author": "Raj Arya",
-    "name": "Cerulean Horizon",
-    "collections": "Twilight",
-    "url": "https://raw.githubusercontent.com/Purv06/Abstrax.github.io/main/Twilight/Flux_Schnell_minimal_fluid_abstract_landscape_cool_curves_form_0_upscayl_2x_upscayl-lite-4x.png",
-    "thumbnail": "https://raw.githubusercontent.com/Purv06/Abstrax.github.io/main/Thumbnail/thumb_Flux_Schnell_minimal_fluid_abstract_landscape_cool_curves_form_0_upscayl_2x_upscayl-lite-4x.jpg",
-    "featured": true
-  },
-  {
-    "author": "Raj Arya",
     "name": "Silk Abyss",
     "collections": "Arc",
     "url": "https://raw.githubusercontent.com/Purv06/Abstrax.github.io/main/Arc/scene_(5).png",
@@ -29,6 +13,20 @@
     "url": "https://raw.githubusercontent.com/Purv06/Abstrax.github.io/main/Crafted/scene_(2).png",
     "id": "0c485f226d328053e94445c98ddcd2f936eec1c0c15fe3ec99cc6f7dd6bf5d68",
     "featured": true
+  },
+  {
+    "author": "Raj Arya",
+    "name": "Azure Wave",
+    "collections": "Dazzll",
+    "url": "https://raw.githubusercontent.com/Purv06/Abstrax.github.io/main/Dazzll/Flux_Schnell_minimal_layered_abstract_design_featuring_ultraso_1_upscayl_2x_upscayl-lite-4x.png",
+    "thumbnail": "https://raw.githubusercontent.com/Purv06/Abstrax.github.io/main/Thumbnail/thumb_Flux_Schnell_minimal_layered_abstract_design_featuring_ultraso_1_upscayl_2x_upscayl-lite-4x.jpg"
+  },
+  {
+    "author": "Raj Arya",
+    "name": "Cerulean Horizon",
+    "collections": "Twilight",
+    "url": "https://raw.githubusercontent.com/Purv06/Abstrax.github.io/main/Twilight/Flux_Schnell_minimal_fluid_abstract_landscape_cool_curves_form_0_upscayl_2x_upscayl-lite-4x.png",
+    "thumbnail": "https://raw.githubusercontent.com/Purv06/Abstrax.github.io/main/Thumbnail/thumb_Flux_Schnell_minimal_fluid_abstract_landscape_cool_curves_form_0_upscayl_2x_upscayl-lite-4x.jpg"
   },
   {
     "author": "Raj Arya",
